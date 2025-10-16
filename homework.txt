@@ -6,3 +6,6 @@ A2: 'git add <file>' stages a specific file, 'git add .' stages all changes in t
 
 Q3: What does git push do? What does git pull do?
 A3: 'git push' uploads your local commits to a remote repository branch, while 'git pull' downloads and merges changes from the remote repository into your local branch.
+
+Q4: What’s the difference between fetch and pull?
+A4: 'git fetch' only downloads changes from the remote but doesn’t merge them, while 'git pull' both fetches and automatically merges changes into your local branch.
