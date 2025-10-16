@@ -1,0 +1,2 @@
+Q1: What is the difference between Git and GitHub?
+A1: Git is a version control system used to track changes in source code, while GitHub is a web-based platform that hosts Git repositories and allows collaboration and remote sharing.
