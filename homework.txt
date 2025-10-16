@@ -3,3 +3,6 @@ A1: Git is a version control system used to track changes in source code, while 
 
 Q2: What’s the difference between ‘git add <file>’, ‘git add .’, and ‘git add -A’?
 A2: 'git add <file>' stages a specific file, 'git add .' stages all changes in the current directory, and 'git add -A' stages all changes in the repository, including deletions and modifications.
+
+Q3: What does git push do? What does git pull do?
+A3: 'git push' uploads your local commits to a remote repository branch, while 'git pull' downloads and merges changes from the remote repository into your local branch.
